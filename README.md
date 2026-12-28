@@ -37,7 +37,8 @@ Read the [business report](reports/INSIGHTS.md) for interpretation and limitatio
 | [reports/](reports/) | Dashboard image, KPI and quality JSON, query CSVs, business report |
 | [powerbi/](powerbi/) | Custom theme and detailed instructions to build a new Power BI report |
 | [tests/](tests/) | Data and SQL smoke tests |
-| [reference/](reference/) | Clearly labeled original Power BI dashboard, unchanged |
+
+The original Power BI dashboard is retained locally for learning and is not included in the current repository files.
 
 ## Run locally
 
