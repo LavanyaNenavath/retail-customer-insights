@@ -1,0 +1,7 @@
+shipping_type,purchases,avg_purchase_usd,observed_ratings,avg_observed_rating
+Standard,654,58.46,650,3.82
+2-Day Shipping,627,60.73,620,3.77
+Express,646,60.48,636,3.77
+Free Shipping,675,60.41,667,3.72
+Next Day Air,648,58.63,645,3.72
+Store Pickup,650,59.89,645,3.71

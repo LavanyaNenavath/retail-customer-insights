@@ -1,0 +1,7 @@
+payment_method,purchases,revenue_usd,avg_purchase_usd,avg_observed_rating,observed_ratings,discount_rate_pct,subscriber_rate_pct
+Credit Card,671,40310,60.07,3.79,662,41.73,26.68
+PayPal,677,40109,59.25,3.75,673,41.36,26.59
+Cash,670,40002,59.7,3.75,666,42.24,25.82
+Debit Card,636,38742,60.92,3.76,630,45.44,29.87
+Venmo,634,37374,58.95,3.75,626,45.11,27.44
+Bank Transfer,612,36544,59.71,3.7,606,42.32,25.65

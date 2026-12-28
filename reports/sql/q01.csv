@@ -1,0 +1,17 @@
+category,season,purchases,revenue_usd,avg_purchase_usd
+Clothing,Spring,454,27692,61.0
+Clothing,Winter,448,27274,60.88
+Clothing,Fall,427,26220,61.41
+Clothing,Summer,408,23078,56.56
+Accessories,Fall,324,19874,61.34
+Accessories,Summer,312,19028,60.99
+Accessories,Winter,303,18291,60.37
+Accessories,Spring,301,17007,56.5
+Footwear,Spring,163,9555,58.62
+Footwear,Summer,160,9393,58.71
+Footwear,Fall,136,8665,63.71
+Footwear,Winter,140,8480,60.57
+Outerwear,Fall,88,5259,59.76
+Outerwear,Winter,80,4562,57.02
+Outerwear,Spring,81,4425,54.63
+Outerwear,Summer,75,4278,57.04

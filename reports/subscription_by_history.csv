@@ -1,0 +1,7 @@
+history_segment,subscription_status,purchases,revenue_usd,avg_purchase_usd,avg_observed_rating,observed_ratings,discount_rate_pct,subscriber_rate_pct
+21+ prior,No,1678,100407,59.84,3.75,1667,21.99,0.0
+6–20 prior,No,840,50058,59.59,3.73,836,21.43,0.0
+21+ prior,Yes,661,39226,59.34,3.75,647,100.0,100.0
+0–5 prior,No,329,19971,60.7,3.8,327,22.8,0.0
+6–20 prior,Yes,297,17698,59.59,3.74,292,100.0,100.0
+0–5 prior,Yes,95,5721,60.22,3.72,94,100.0,100.0

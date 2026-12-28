@@ -1,0 +1,5 @@
+category,purchases,revenue_usd,avg_purchase_usd,avg_observed_rating,observed_ratings,discount_rate_pct,subscriber_rate_pct
+Clothing,1737,104264,60.03,3.72,1718,42.08,26.31
+Accessories,1240,74200,59.84,3.77,1229,43.79,26.94
+Footwear,599,36093,60.26,3.79,594,43.24,28.55
+Outerwear,324,18524,57.17,3.75,322,44.44,28.09

@@ -1,0 +1,27 @@
+{
+  "raw_rows": 3900,
+  "raw_columns": 18,
+  "missing_values": {
+    "Customer ID": 0,
+    "Age": 0,
+    "Gender": 0,
+    "Item Purchased": 0,
+    "Category": 0,
+    "Purchase Amount (USD)": 0,
+    "Location": 0,
+    "Size": 0,
+    "Color": 0,
+    "Season": 0,
+    "Review Rating": 37,
+    "Subscription Status": 0,
+    "Shipping Type": 0,
+    "Discount Applied": 0,
+    "Promo Code Used": 0,
+    "Previous Purchases": 0,
+    "Payment Method": 0,
+    "Frequency of Purchases": 0
+  },
+  "exact_duplicate_rows": 0,
+  "duplicate_customer_ids": 0,
+  "discount_equals_promo": true
+}

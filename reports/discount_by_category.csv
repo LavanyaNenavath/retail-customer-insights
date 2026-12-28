@@ -1,0 +1,9 @@
+category,discount_applied,purchases,revenue_usd,avg_purchase_usd,avg_observed_rating,observed_ratings,discount_rate_pct,subscriber_rate_pct
+Clothing,No,1006,60585,60.22,3.73,1006,0.0,0.0
+Clothing,Yes,731,43679,59.75,3.71,712,100.0,62.52
+Accessories,No,697,42440,60.89,3.77,697,0.0,0.0
+Accessories,Yes,543,31760,58.49,3.76,532,100.0,61.51
+Footwear,No,340,20087,59.08,3.79,340,0.0,0.0
+Footwear,Yes,259,16006,61.8,3.8,254,100.0,66.02
+Outerwear,No,180,10558,58.66,3.77,180,0.0,0.0
+Outerwear,Yes,144,7966,55.32,3.71,142,100.0,63.19

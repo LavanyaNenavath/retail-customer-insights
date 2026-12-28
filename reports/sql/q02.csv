@@ -1,0 +1,9 @@
+category,discount_applied,purchases,avg_purchase_usd,revenue_usd
+Accessories,No,697,60.89,42440
+Accessories,Yes,543,58.49,31760
+Clothing,No,1006,60.22,60585
+Clothing,Yes,731,59.75,43679
+Footwear,No,340,59.08,20087
+Footwear,Yes,259,61.8,16006
+Outerwear,No,180,58.66,10558
+Outerwear,Yes,144,55.32,7966

@@ -1,0 +1,10 @@
+{
+  "purchase_records": 3900,
+  "unique_customers": 3900,
+  "revenue_usd": 233081,
+  "avg_purchase_usd": 59.76,
+  "subscriber_rate_pct": 27.0,
+  "discount_rate_pct": 43.0,
+  "avg_observed_rating": 3.75,
+  "ratings_imputed": 37
+}

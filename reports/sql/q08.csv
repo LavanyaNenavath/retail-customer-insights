@@ -1,0 +1,5 @@
+gender,subscription_status,discount_applied,purchases,avg_purchase_usd
+Female,No,No,1248,60.25
+Male,No,No,975,59.98
+Male,No,Yes,624,58.92
+Male,Yes,Yes,1053,59.49
