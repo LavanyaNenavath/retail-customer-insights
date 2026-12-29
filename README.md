@@ -83,8 +83,3 @@ Open the generated `data/customer_clean.csv` in Excel and Insert → PivotTable.
 
 The 3,900 records contain one unique customer ID each. The dataset has no exact purchase dates, product costs, margins, quantities or acquisition channels. It is not a complete order history, and cannot support profit, growth over time, churn, retention or customer lifetime value estimates. Ratings have 37 missing values; observed-rating metrics exclude imputed scores. Demographic and subscription/discount associations may reflect how the dataset was constructed. Recommendations are exploratory, not proof of causality.
 
-## Source & license
-
-This is a customized learning project based on [Amlan Mohanty's Customer Shopping Behavior Analysis](https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI). The original MIT license and copyright notice are preserved in [LICENSE](LICENSE). The original CSV and clearly labeled reference PBIX are retained; the revised analysis code, notebook, SQL, report, dashboard and setup/test workflow were generated for Lavanya's portfolio with AI assistance.
-
-The raw dataset is included as supplied by the upstream project. Its separate provenance and redistribution terms were not independently verified; review the upstream dataset source and terms before making this repository public. Learn and verify the implementation before representing it as your own work in interviews.
